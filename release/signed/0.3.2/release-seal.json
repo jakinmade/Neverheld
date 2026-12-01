@@ -1,0 +1,32 @@
+{
+  "seal_format_version": "2",
+  "canonicalization": "RFC 8785 (JCS)",
+  "record": {
+    "seal_format_version": "2",
+    "key_id": "neverheld-release-2026-12",
+    "release": {
+      "id": "neverheld-0.3.2",
+      "manifest_sha256": "85b352e835d243acef7c09f7fef04a6b9d621cd374c30f7197df109e3788ab5e",
+      "manifest_files": 26
+    }
+  },
+  "content_hash": {
+    "alg": "SHA-256",
+    "value": "83febcbc137cb3f7bbb9f79c60327b947505399224c50f38641819f31e7c227c"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "neverheld-release-2026-12",
+    "signed_message": "content_hash.value (ASCII hex)",
+    "value_b64": "mGFjAoNbBmRQwmgbAq+dXhIZBYKHvvkr7nZZJMmT4nPGtXdeEul+gT2s6qpp9alKaKBvAXrxeyF/HDI0IA1RDQ=="
+  },
+  "timestamps": [
+    {
+      "type": "self-asserted",
+      "content_hash": "83febcbc137cb3f7bbb9f79c60327b947505399224c50f38641819f31e7c227c",
+      "time": "2026-12-01T23:05:50Z",
+      "key_id": "neverheld-release-2026-12",
+      "signature_b64": "cocEhDM/Cw5t3BgJz2V7fDIsa9mMSVKQpFkIVETAPLtWSDi/bQsxGK4GzsCkGMZqwehlTGSgHsOI8r2/GVV2Dw=="
+    }
+  ]
+}
