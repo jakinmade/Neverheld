@@ -18,5 +18,5 @@ State these to every buyer.
 - **Files opened by other routes.** Only file inputs, drops and files the host records are listed.
 - **Legal conclusions.** Control Answers are evidence for counsel and auditors. They are not HIPAA, MHMDA, SOC 2, ethics or FTC determinations.
 - **Independent audit.** None has been done.
-- **Release identity.** Until a NEVERHELD release key is generated and published, no release can be checked as authentic.
+- **Release identity.** A signed release proves the released files came from the holder of the `neverheld-release-2026-12` key. It says nothing about any browser session. The release timestamp is self-asserted until an RFC 3161 timestamp is attached.
 - **QR route.** The QR code opens a hosted copy of the verifier, which needs a connection. The offline route is the verifier file.

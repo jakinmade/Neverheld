@@ -36,4 +36,4 @@ See `docs/LIMITATIONS.md`, `docs/SECURITY-BOUNDARIES.md`, `docs/PROOF-FORMAT.md`
 
 `npm ci`, then `npm run check` (typecheck, unit and release tests, size, real-browser checks). `BROWSERS=chromium,firefox,webkit npm run test:browser` and `npm run test:nextjs` run the browser matrix and the Next.js fixture. `npm run package` builds `dist/neverheld-<version>.tar.gz`; `npm run repro:check` confirms that two clean builds are byte-identical; `npm run sign:release -- dist/neverheld-<version>/release-manifest.json` signs it (key kept outside the repository). Runtime size: about 12.5 KB gzip, under the 15 KB target.
 
-The published public-key file is still a placeholder pending a dedicated NEVERHELD release keypair. Never reuse another product's signing key.
+Releases are signed with the dedicated NEVERHELD Ed25519 release key `neverheld-release-2026-12` (public key in `release/release-public-key.json`; the private key is held offline by the owner, outside GitHub). Never reuse another product's signing key.

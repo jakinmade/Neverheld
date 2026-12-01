@@ -33,7 +33,7 @@ Status at 27 Nov 2026, kit 0.3.2, commit `7c9f32c` or later (branch `build/phase
 ## Before the first signed release
 | Item | Status |
 |---|---|
-| Generate the dedicated NEVERHELD Ed25519 key offline; store it outside GitHub; publish the public key in `release/release-public-key.json`; agree rotation | 🔒 |
+| Generate the dedicated NEVERHELD Ed25519 key offline; store it outside GitHub; publish the public key in `release/release-public-key.json`; agree rotation | ✅ key `neverheld-release-2026-12` generated 1 Dec 2026, held by owner outside GitHub; rotation: new key id per rotation, old public keys kept listed |
 | Choose an independent TSA (for example a commercial TSA, or FreeTSA for a pilot) and keep its CA certificate with the release | 🔒 |
 | Decide whether to require a `Connection-Allowlist` header from hosts for "supported" in Chrome (currently recorded only) | 🔒 |
 | Name, domain and trademark check for "NEVERHELD" | 🔒 |
